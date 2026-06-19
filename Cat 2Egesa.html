@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Registration Form</title>
+</head>
+<body>
+    <h1>Patient Registratin Form</h1>
+    <P>Plese fill in all the required fields below to complete your registraton</P>
+    <form>
+        <!--Full Name-->
+<label for="fullname">fullname</label><br>
+<input type="text" d="fullname" name="fullname" required><br><br>
+<!--email adresss-->
+<label for="email" id="email" name="email"requred><br><br>
+        <!--phone number-->
+<label for="phone name">phone number</label><br>
+<input type="text" d="phone number" name="phone number" required><br><br>
+ <!--Date of Birth-->
+<label for="dob">date of birth</label><br>
+<input type="date" id="dob" name="dob" required><br><br>
+ <!--Gender-->
+<label for="Gender"></label><br>
+<input type="radio" id="male" name="gender" value="Male">
+<label for="male">Male</label><br><br>
+<input type="radio" id="female" name="gender" value="Female">
+<label for="female">Female</label><br><br>
+<input type="radio" id="other" name="gender" value="Other">
+<label for="other">Other</label><br><br>
+  <!-- Country of Residence -->
+        <label for="country">Country of Residence:</label><br>
+        <select id="country" name="country" required>
+            <option value="">--Select Country--</option>
+            <option value="Kenya">Kenya</option>
+            <option value="Uganda">Uganda</option>
+            <option value="Tanzania">Tanzania</option>
+            <option value="Rwanda">Rwanda</option>
+            <option value="Burundi">Burundi</option>
+            <option value="Other">Other</option>
+        </select>
+        <br><br>
+        <!-- Services Required -->
+        <label>Services Required:</label><br>
+        <input type="checkbox" id="consultation" name="services" value="Consultation">
+        <label for="consultation">Consultation</label><br>
+        <input type="checkbox" id="laboratory" name="services" value="Laboratory Tests">
+        <label for="laboratory">Laboratory Tests</label><br>
+        <input type="checkbox" id="pharmacy" name="services" value="Pharmacy">
+        <label for="pharmacy">Pharmacy</label><br>
+        <input type="checkbox" id="radiology" name="services" value="Radiology">
+        <label for="radiology">Radiology</label><br><br>
+        <!-- Additional Comments -->
+        <label for="comments">Additional Comments:</label><br>
+        <textarea id="comments" name="comments" rows="4" cols="40"
+        placeholder="Enter any additional information here..."></textarea>
+        <br><br>
+<!--Submit Button-->
+<input type="submit" value="Register">
+<!--Reset Button-->
+<input type="reset" value="Clear Form">
+</form>
+<!--End of Ptient Registration Form-->
+</body>
+</html>
